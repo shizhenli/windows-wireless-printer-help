@@ -1,8 +1,8 @@
 ---
-title: "HP Printer Offline but Connected to Wi-Fi on Mac: Fix the Windows 11 Offline Status"
-description: "Fix the HP printer offline but connected to Wi-Fi Mac issue on Windows 11. Diagnose the queue state and restore printing without resetting your network."
-seo_title: "HP Printer Offline but Connected to Wi-Fi Mac: Windows 11 Fix"
-seo_description: "Fix the HP printer offline but connected to Wi-Fi Mac issue on Windows 11. Diagnose the queue state and restore printing without resetting your network."
+title: "HP Printer Offline but Connected to Wi-Fi on Windows 11: Fix the Offline Status"
+description: "Fix the HP printer offline but connected to Wi-Fi issue on Windows 11. Diagnose the queue state and restore printing without resetting your network."
+seo_title: "HP Printer Offline but Connected to Wi-Fi: Windows 11 Fix"
+seo_description: "Fix the HP printer offline but connected to Wi-Fi issue on Windows 11. Diagnose the queue state and restore printing without resetting your network."
 keywords:
   - "hp printer offline but connected to wifi mac"
 date: 2026-11-29T09:12:32+08:00
@@ -17,7 +17,7 @@ Your Windows 11 PC shows the HP printer as offline even though it's powered on a
 
 ## Check the Printer's Actual Network Status
 
-On the printer's control panel, print a network configuration report. Look for the IP address and status. If it shows "Connected" with a valid IP, the printer is on the network. If the IP is 0.0.0.0 or blank, the printer lost its connection—reconnect it to Wi-Fi first. This is common with the **hp printer offline but connected to wifi mac** scenario, where the Mac sees it but Windows doesn't.
+On the printer's control panel, print a network configuration report. Look for the IP address and status. If it shows "Connected" with a valid IP, the printer is on the network. If the IP is 0.0.0.0 or blank, the printer lost its connection—reconnect it to Wi-Fi first. This article applies to a Windows 11 client; a printer that is visible from a Mac is not evidence that Windows has the correct port or driver.
 
 ## Verify the Windows Queue and Port
 
@@ -29,8 +29,4 @@ Print a test page from the queue (Printer > Print Test Page). If it prints, the 
 
 ## Rollback Note
 
-If switching ports or restarting the spooler causes new errors, revert to the previous port selection and restart your PC. For persistent issues,
-
-![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) before making further changes.
+If switching ports or restarting the spooler causes new errors, revert to the previous port selection and restart your PC. For persistent issues, include the printer model, Windows 11 build, printer IP, port type, queue status, and exact error text in your request. [Ask for help](/#consult) before making further changes.
