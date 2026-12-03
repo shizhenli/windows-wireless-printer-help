@@ -1,7 +1,7 @@
 ---
 title: "WSD Port Printer Offline: Diagnose the Port Before You Reset"
 description: "Fix a WSD port printer that shows offline in Windows 11 even though it is powered on. Diagnose the port, restart the WSD service, and verify the connection."
-seo_title: "WSD Port Printer Offline on Windows 11: Fix the Offline Status"
+seo_title: "WSD Port Printer Offline: Diagnose the Port Before You Reset"
 seo_description: "Fix a WSD port printer that shows offline in Windows 11 even though it is powered on. Diagnose the port, restart the WSD service, and verify the connection."
 keywords:
   - "wsd port printer offline"

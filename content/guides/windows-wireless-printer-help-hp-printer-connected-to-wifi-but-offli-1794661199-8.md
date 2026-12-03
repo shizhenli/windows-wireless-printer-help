@@ -1,7 +1,7 @@
 ---
 title: "HP Printer Connected to Wi-Fi but Offline on Windows 10: Fix the Offline Status"
 description: "Fix an HP printer that shows offline in Windows 10 despite being powered on and connected to Wi-Fi. Follow these targeted steps to restore the correct status."
-seo_title: "HP Printer Connected to Wi-Fi but Offline Windows 10 Fix"
+seo_title: "HP Printer Connected to Wi-Fi but Offline on Windows 10: Fix the Offline Status"
 seo_description: "Fix an HP printer that shows offline in Windows 10 despite being powered on and connected to Wi-Fi. Follow these targeted steps to restore the correct status."
 keywords:
   - "hp printer connected to wifi but offline windows 10"

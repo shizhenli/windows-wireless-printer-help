@@ -1,7 +1,7 @@
 ---
 title: "HP Smart Printer Offline on Windows 11: Fix the Offline Status Before You Reset"
 description: "Your HP Smart printer shows offline in Windows 11 even though it's powered on. Follow these controlled checks to restore the correct status without resetting everything."
-seo_title: "HP Smart Printer Offline Windows 11: Fix the Offline Status"
+seo_title: "HP Smart Printer Offline on Windows 11: Fix the Offline Status Before You Reset"
 seo_description: "Your HP Smart printer shows offline in Windows 11 even though it's powered on. Follow these controlled checks to restore the correct status without resetting everything."
 keywords:
   - "hp smart printer offline windows 11"

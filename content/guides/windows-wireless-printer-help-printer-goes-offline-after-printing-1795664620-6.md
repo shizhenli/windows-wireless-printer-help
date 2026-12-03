@@ -1,7 +1,7 @@
 ---
 title: "Printer Goes Offline After Printing? Fix Windows 11 Offline Status"
 description: "Your wireless printer goes offline after printing on Windows 11. Follow these steps to diagnose the queue state and restore the online status."
-seo_title: "Printer Goes Offline After Printing: Windows 11 Fix"
+seo_title: "Printer Goes Offline After Printing? Fix Windows 11 Offline Status"
 seo_description: "Your wireless printer goes offline after printing on Windows 11. Follow these steps to diagnose the queue state and restore the online status."
 keywords:
   - "printer goes offline after printing"

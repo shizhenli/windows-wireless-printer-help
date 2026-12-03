@@ -1,7 +1,7 @@
 ---
 title: "Wireless Printer Not Found on Windows 11: Fix Discovery Before You Reset"
 description: "Windows 11 can't find your wireless printer on the same network? Follow these targeted checks to restore discovery without resetting everything."
-seo_title: "Wireless Printer Not Found on Windows 11? Fix Discovery"
+seo_title: "Wireless Printer Not Found on Windows 11: Fix Discovery Before You Reset"
 seo_description: "Windows 11 can't find your wireless printer on the same network? Follow these targeted checks to restore discovery without resetting everything."
 keywords:
   - "wireless printer not found"

@@ -1,7 +1,7 @@
 ---
 title: "Wireless Printer Not Found on Windows 11: Confirm the Network Path First"
 description: "Windows 11 cannot discover your wireless printer on the same network? Follow these checks to confirm the network path and restore discovery."
-seo_title: "Wireless Printer Not Found on Windows 11? Fix Discovery"
+seo_title: "Wireless Printer Not Found on Windows 11: Confirm the Network Path First"
 seo_description: "Windows 11 cannot discover your wireless printer on the same network? Follow these checks to confirm the network path and restore discovery."
 keywords:
   - "wireless printer not found"

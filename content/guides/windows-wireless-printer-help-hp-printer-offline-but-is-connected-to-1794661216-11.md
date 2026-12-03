@@ -1,7 +1,7 @@
 ---
 title: "HP Printer Offline but Connected to Wi-Fi: Reset the Windows 11 Offline Flag"
 description: "Your HP printer shows offline in Windows 11 even though it's on Wi-Fi. Follow these steps to reset the offline flag and restore printing."
-seo_title: "HP Printer Offline but Connected to Wi-Fi: Windows 11 Fix"
+seo_title: "HP Printer Offline but Connected to Wi-Fi: Reset the Windows 11 Offline Flag"
 seo_description: "Your HP printer shows offline in Windows 11 even though it's on Wi-Fi. Follow these steps to reset the offline flag and restore printing."
 keywords:
   - "hp printer offline but is connected to wifi"
