@@ -1,7 +1,7 @@
 ---
 title: "Printer Driver Unavailable Windows: Fix Wireless Printer Not Found"
 description: "Windows 11 cannot discover your wireless printer on the same network. Follow these steps to diagnose the printer driver unavailable windows issue and restore discovery."
-seo_title: "Printer Driver Unavailable Windows: Fix Wireless Printer Not Found"
+seo_title: "Printer Driver Unavailable Windows: Fix Wireless Printer Discovery"
 seo_description: "Windows 11 cannot discover your wireless printer on the same network. Follow these steps to diagnose the printer driver unavailable windows issue and restore discovery."
 keywords:
   - "printer driver unavailable windows"

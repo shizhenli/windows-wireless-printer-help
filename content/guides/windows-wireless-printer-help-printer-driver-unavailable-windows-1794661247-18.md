@@ -1,7 +1,7 @@
 ---
 title: "Wireless Printer Not Found on Windows 11: Check Driver Availability First"
 description: "Windows 11 cannot discover your wireless printer? Learn how to check driver availability and restore the expected outcome when the printer is not found."
-seo_title: "printer driver unavailable windows: Fix Wireless Printer Not Found"
+seo_title: "Printer Driver Unavailable Windows: Check Driver Availability First"
 seo_description: "Windows 11 cannot discover your wireless printer? Learn how to check driver availability and restore the expected outcome when the printer is not found."
 keywords:
   - "printer driver unavailable windows"
