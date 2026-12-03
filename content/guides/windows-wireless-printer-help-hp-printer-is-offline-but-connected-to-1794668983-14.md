@@ -29,8 +29,6 @@ Print a Windows test page from Printer properties. If it prints, the offline sta
 
 ## Rollback Note
 
-If changing the port or restarting the spooler causes new errors, revert to the previous port selection and restart the spooler again. For guided diagnosis,
+If changing the port or restarting the spooler causes new errors, revert to the previous port selection and restart the spooler again. For guided diagnosis, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

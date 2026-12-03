@@ -29,8 +29,6 @@ After correcting the port or clearing the offline checkmark, print a Windows tes
 
 ## Rollback note
 
-Before deleting or recreating a port, record the existing port name and IP so you can restore it if the new port does not respond. If the queue remains offline after these checks,
+Before deleting or recreating a port, record the existing port name and IP so you can restore it if the new port does not respond. If the queue remains offline after these checks, [ask for help](/#consult) before removing the driver.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) before removing the driver.

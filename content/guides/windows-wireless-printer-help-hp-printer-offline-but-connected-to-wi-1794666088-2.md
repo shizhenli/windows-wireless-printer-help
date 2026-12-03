@@ -33,8 +33,6 @@ Press Windows + R, type `services.msc`, and press Enter. Find "Print Spooler," r
 
 ## Rollback Note
 
-If these steps don't resolve the **hp printer offline but connected to wifi** status, avoid deleting the printer until you've noted its IP address and driver version. You can then remove and re-add it using the original IP. For personalized assistance,
+If these steps don't resolve the **hp printer offline but connected to wifi** status, avoid deleting the printer until you've noted its IP address and driver version. You can then remove and re-add it using the original IP. For personalized assistance, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

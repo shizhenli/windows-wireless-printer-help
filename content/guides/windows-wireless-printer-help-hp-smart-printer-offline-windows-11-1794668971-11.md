@@ -29,8 +29,6 @@ Print a Windows test page from Printer properties > General > Print Test Page. A
 
 ## Rollback note
 
-If you changed the port and printing worsens, return to Printer properties > Ports and reselect the original port you noted earlier. If the queue remains offline after these checks,
+If you changed the port and printing worsens, return to Printer properties > Ports and reselect the original port you noted earlier. If the queue remains offline after these checks, [ask for help](/#consult) before removing the printer.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) before removing the printer.

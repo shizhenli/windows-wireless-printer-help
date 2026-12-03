@@ -31,8 +31,6 @@ Print a one-page test document from Notepad. Watch the queue: the job should app
 
 If clearing the queue causes your printer to disappear, go to Printers & scanners and use Add device to reinstall it. Your original driver settings remain intact.
 
-If the queue still jams after these steps,
+If the queue still jams after these steps, [ask for help](/#consult) for a guided diagnosis.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) for a guided diagnosis.

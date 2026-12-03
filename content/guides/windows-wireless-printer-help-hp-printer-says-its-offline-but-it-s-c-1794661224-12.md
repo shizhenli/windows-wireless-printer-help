@@ -31,8 +31,6 @@ Return to Printers & scanners, open the printer's properties, and check the Port
 
 Print a one-page test from Notepad. If the queue status changes to "Printing" and the page emerges, the offline flag is cleared. If it still shows offline, the printer's Wi-Fi address may have changed; confirm the IP in the printer's network settings matches the port.
 
-If the queue still refuses to clear,
+If the queue still refuses to clear, [ask for help](/#consult) before making deeper changes.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) before making deeper changes.

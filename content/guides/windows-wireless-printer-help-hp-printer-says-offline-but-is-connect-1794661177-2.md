@@ -35,8 +35,6 @@ Print a Windows test page from Printer properties > Print Test Page. If it print
 
 If changing the port breaks printing, return to Ports and recheck the original port, then restart the spooler again.
 
-If the queue still shows offline after these steps,
+If the queue still shows offline after these steps, [ask for help](/#consult) with your printer model and the port name you see.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) with your printer model and the port name you see.

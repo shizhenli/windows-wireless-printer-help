@@ -27,8 +27,6 @@ Print a Windows test page from Printer properties > General. If it prints, the o
 ## Rollback note
 If switching ports causes no output, return to the original port and restart the spooler again. This restores your previous setup before further changes.
 
-If the queue still marks the printer offline after these checks, the remaining cause is usually a driver-level mismatch. For a controlled diagnosis,
+If the queue still marks the printer offline after these checks, the remaining cause is usually a driver-level mismatch. For a controlled diagnosis, [ask for help](/#consult). This **hp printer offline but connected to wifi mac** scenario is resolved once the queue reports Ready and the test page prints.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult). This **hp printer offline but connected to wifi mac** scenario is resolved once the queue reports Ready and the test page prints.

@@ -33,8 +33,6 @@ Print a test page: right-click your HP printer in Settings and choose Printer pr
 
 ## Rollback Note
 
-If restarting the spooler causes other printers to disappear, restart your PC to restore them. For persistent issues,
+If restarting the spooler causes other printers to disappear, restart your PC to restore them. For persistent issues, [ask for help](/#consult) before making further changes.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) before making further changes.

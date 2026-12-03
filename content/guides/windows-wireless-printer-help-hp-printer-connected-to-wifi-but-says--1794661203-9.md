@@ -31,8 +31,6 @@ Print a one-page test document from Notepad. Watch the queue: if the job moves f
 
 If clearing Use Printer Offline or changing the port makes printing worse, return to Printer > Properties > Ports and restore the previous port selection. You can also re-check Use Printer Offline to return to the original state before continuing diagnosis.
 
-If the queue still reports the printer offline after these checks, the issue may be the driver or the printer's sleep behavior. For a controlled next step,
+If the queue still reports the printer offline after these checks, the issue may be the driver or the printer's sleep behavior. For a controlled next step, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

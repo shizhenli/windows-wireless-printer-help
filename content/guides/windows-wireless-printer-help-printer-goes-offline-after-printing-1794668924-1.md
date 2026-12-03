@@ -35,8 +35,6 @@ After any fix, print a test page from the printer's properties. If it prints suc
 
 If changes make things worse, use System Restore to revert to a previous point. Also, note any settings you changed so you can undo them manually.
 
-If the problem persists,
+If the problem persists, [ask for help](/#consult) for further assistance.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) for further assistance.

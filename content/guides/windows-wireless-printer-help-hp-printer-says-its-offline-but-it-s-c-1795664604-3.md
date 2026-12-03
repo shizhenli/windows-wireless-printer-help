@@ -29,8 +29,6 @@ Print a Windows test page from Printer > Properties > Print Test Page. If it pri
 
 ## Rollback note
 
-If you added a new port, you can revert by selecting the original port in the Ports tab. If you restarted the spooler, no rollback is needed. For persistent offline status after these checks,
+If you added a new port, you can revert by selecting the original port in the Ports tab. If you restarted the spooler, no rollback is needed. For persistent offline status after these checks, [ask for help](/#consult) before resetting the printer.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) before resetting the printer.

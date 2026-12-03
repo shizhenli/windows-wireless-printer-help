@@ -29,8 +29,6 @@ Print a one-page test from Notepad. Watch the queue status during and after the 
 
 ## Rollback note
 
-If changes make printing worse, return the port selection and sleep setting to their previous values, then restart the Print Spooler again. For a guided diagnosis,
+If changes make printing worse, return the port selection and sleep setting to their previous values, then restart the Print Spooler again. For a guided diagnosis, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

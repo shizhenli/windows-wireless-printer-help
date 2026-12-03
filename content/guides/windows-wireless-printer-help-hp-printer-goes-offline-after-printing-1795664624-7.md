@@ -33,8 +33,6 @@ Print a one-page test document from Notepad. Watch the queue: the job should mov
 
 ## Rollback note
 
-If clearing the flag or power-cycling makes no difference, stop and avoid removing the printer or reinstalling drivers, since that discards a useful clue. For a controlled diagnosis of why the **hp printer goes offline after printing**,
+If clearing the flag or power-cycling makes no difference, stop and avoid removing the printer or reinstalling drivers, since that discards a useful clue. For a controlled diagnosis of why the **hp printer goes offline after printing**, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

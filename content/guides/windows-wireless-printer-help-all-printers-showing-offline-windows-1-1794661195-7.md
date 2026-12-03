@@ -31,8 +31,6 @@ Print a one-page test from Notepad. If it prints, the queue status should change
 
 If you changed the port and printing fails, return to Ports and reselect the original entry. Then restart the spooler again to restore the prior state.
 
-If the queue still marks the printer offline after these checks,
+If the queue still marks the printer offline after these checks, [ask for help](/#consult) before reinstalling the driver.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) before reinstalling the driver.

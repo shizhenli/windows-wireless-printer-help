@@ -29,8 +29,6 @@ Open Notepad, type a test line, and press Ctrl + P. Select your HP printer and p
 
 ## Rollback Note
 
-If re-adding the printer fails, use System Restore to return to a point before the change, or reinstall the HP driver from the official site. For guided help,
+If re-adding the printer fails, use System Restore to return to a point before the change, or reinstall the HP driver from the official site. For guided help, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

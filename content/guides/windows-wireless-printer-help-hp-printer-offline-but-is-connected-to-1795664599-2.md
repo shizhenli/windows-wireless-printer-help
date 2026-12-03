@@ -27,8 +27,6 @@ Print a Windows test page from Printer properties > General > Print Test Page. S
 ## Rollback note
 If the TCP/IP port change makes things worse, return to the previous port in Printer properties > Ports and restart the spooler again.
 
-If the status persists after these checks,
+If the status persists after these checks, [ask for help](/#consult) with your port type and printer IP so the diagnosis can continue without guesswork.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) with your port type and printer IP so the diagnosis can continue without guesswork.

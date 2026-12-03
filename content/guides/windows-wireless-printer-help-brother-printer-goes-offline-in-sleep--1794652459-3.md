@@ -33,8 +33,6 @@ Print a Windows test page from Printer Properties > General > Print Test Page. T
 
 ## Rollback Note
 
-If printing fails after these changes, re-enable the power management checkbox and restart the Print Spooler service to return to the previous state. For guided diagnosis,
+If printing fails after these changes, re-enable the power management checkbox and restart the Print Spooler service to return to the previous state. For guided diagnosis, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

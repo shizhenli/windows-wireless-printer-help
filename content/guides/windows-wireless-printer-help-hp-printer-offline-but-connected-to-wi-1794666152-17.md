@@ -35,8 +35,6 @@ Print a test page from Printer properties > General > Print Test Page. If it pri
 
 If changing the port breaks printing, return to the previous port setting and restart the spooler again.
 
-If these steps don't resolve it,
+If these steps don't resolve it, [ask for help](/#consult) for a guided diagnosis.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) for a guided diagnosis.

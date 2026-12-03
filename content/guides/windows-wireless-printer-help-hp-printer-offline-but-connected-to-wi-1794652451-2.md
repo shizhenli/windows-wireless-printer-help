@@ -35,8 +35,6 @@ Print a Windows test page from Printer > Properties > General > Print Test Page.
 
 If changing the port breaks printing, return to Ports and reselect the previous port. If you removed a port, re-add it with the original IP. Keep a note of the old settings before editing.
 
-If the queue still marks the printer offline after these checks,
+If the queue still marks the printer offline after these checks, [ask for help](/#consult) for a guided diagnosis.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) for a guided diagnosis.

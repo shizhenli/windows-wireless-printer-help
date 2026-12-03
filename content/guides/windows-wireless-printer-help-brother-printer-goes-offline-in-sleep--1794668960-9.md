@@ -29,8 +29,6 @@ Print a one-page test document, let the printer sleep for ten minutes, then prin
 
 ## Rollback note
 
-If the new port or power settings cause failures, return to the previous port entry and re-enable the original power-saving option. For guided diagnosis,
+If the new port or power settings cause failures, return to the previous port entry and re-enable the original power-saving option. For guided diagnosis, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

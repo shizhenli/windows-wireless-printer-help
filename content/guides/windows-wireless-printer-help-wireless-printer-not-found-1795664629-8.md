@@ -21,8 +21,6 @@ Next, test basic reachability. Run `ping <printer-IP>` from the PC. A reply conf
 Then confirm discovery services. In Windows, go to Settings > Bluetooth & devices > Printers & scanners and select Add device. If the printer still does not appear, open Services (services.msc) and ensure Function Discovery Provider Host and Function Discovery Resource Publication are running and set to Automatic. Restart both services, then retry.  
 If the printer remains missing, this is a classic **wireless printer not found** situation that often clears after a controlled reset. Turn off the printer, wait 30 seconds, and turn it back on. Restart the PC and repeat the Add device step.  
 Verification test: after these steps, return to Add device and confirm the printer appears by name. If it does, complete the setup and print a test page.  
-Rollback note: if you changed any service startup type, record the original setting before editing so you can restore it if printing behavior changes. For guided diagnosis,
+Rollback note: if you changed any service startup type, record the original setting before editing so you can restore it if printing behavior changes. For guided diagnosis, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

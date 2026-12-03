@@ -31,8 +31,6 @@ Print a one-page test document from Notepad. Watch the queue: the status should 
 
 If you changed the port or driver during diagnosis and printing worsens, use System Restore to return to a restore point created before your changes, or reinstall the original HP driver from the manufacturer's site.
 
-If the offline flag persists after these checks,
+If the offline flag persists after these checks, [ask for help](/#consult) with your ping result and queue status ready.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) with your ping result and queue status ready.

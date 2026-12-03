@@ -33,8 +33,6 @@ Print a test page from the printer's properties (right-click printer > Printer p
 
 ## Rollback Note
 
-If changes don't help, revert the port to its previous setting or use System Restore to undo recent driver updates. For personalized help,
+If changes don't help, revert the port to its previous setting or use System Restore to undo recent driver updates. For personalized help, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

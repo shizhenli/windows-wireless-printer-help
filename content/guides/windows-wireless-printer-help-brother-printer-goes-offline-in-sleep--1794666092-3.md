@@ -29,8 +29,6 @@ Print a one-page test from Notepad. Then let the printer enter sleep mode for th
 
 ## Rollback note
 
-If the new port does not restore printing, return to the original port in Ports and re-enable the previous setting before making further changes. For guided diagnosis,
+If the new port does not restore printing, return to the original port in Ports and re-enable the previous setting before making further changes. For guided diagnosis, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

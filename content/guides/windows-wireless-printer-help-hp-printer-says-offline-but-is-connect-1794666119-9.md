@@ -33,8 +33,6 @@ Print a test page from Printer properties. If it prints, the offline status is r
 
 ## Rollback Note
 
-If changing the port breaks printing, return to the previous port setting and restart the spooler. For guided help,
+If changing the port breaks printing, return to the previous port setting and restart the spooler. For guided help, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

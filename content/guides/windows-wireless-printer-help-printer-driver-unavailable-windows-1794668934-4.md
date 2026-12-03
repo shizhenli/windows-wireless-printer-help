@@ -29,8 +29,6 @@ After installing the driver, return to Printers & scanners and click Add device 
 
 ## Rollback Note
 
-If manual driver installation causes errors, use Device Manager to right-click the printer and select Uninstall device, then restart Windows. Reinstall the driver from the manufacturer's package. If discovery still fails,
+If manual driver installation causes errors, use Device Manager to right-click the printer and select Uninstall device, then restart Windows. Reinstall the driver from the manufacturer's package. If discovery still fails, [ask for help](/#consult) before changing router settings.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) before changing router settings.

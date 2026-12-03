@@ -33,8 +33,6 @@ Print a one-page test document from Notepad. Watch the queue status: it should c
 
 ## Rollback Note
 
-If changing the port causes new errors, return to Ports and recheck the original WSD port. Then restart the spooler again. If the offline status returns,
+If changing the port causes new errors, return to Ports and recheck the original WSD port. Then restart the spooler again. If the offline status returns, [ask for help](/#consult) for a deeper port and driver review.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) for a deeper port and driver review.

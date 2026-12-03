@@ -31,8 +31,6 @@ Print a one-page test document from Notepad. If it prints, the queue state is re
 
 If restarting the spooler causes other printers to disappear, restart the Print Spooler service again and wait two minutes for devices to repopulate. Do not remove the printer until you have confirmed the queue state.
 
-If the offline flag persists after these checks,
+If the offline flag persists after these checks, [ask for help](/#consult) before changing ports or drivers.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) before changing ports or drivers.

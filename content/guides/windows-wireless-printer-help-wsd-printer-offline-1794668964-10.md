@@ -29,8 +29,6 @@ Print a test page from Printer > Properties > Print Test Page. Confirm the job l
 
 ## Rollback Note
 
-If the new port does not print, return to Ports, reselect the original WSD port, and restart the spooler to restore the previous state. For guided diagnosis,
+If the new port does not print, return to Ports, reselect the original WSD port, and restart the spooler to restore the previous state. For guided diagnosis, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

@@ -29,8 +29,6 @@ Print a one-page test from Notepad. Watch the queue window: a job should appear 
 
 ## Rollback note
 
-If re-adding the printer fails, reinstall the original HP driver from the manufacturer's site rather than a generic driver, and recheck the queue. For hands-on help with a queue that will not refresh,
+If re-adding the printer fails, reinstall the original HP driver from the manufacturer's site rather than a generic driver, and recheck the queue. For hands-on help with a queue that will not refresh, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

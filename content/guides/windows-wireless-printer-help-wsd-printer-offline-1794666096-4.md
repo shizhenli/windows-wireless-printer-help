@@ -31,8 +31,6 @@ Print a test page from Printer properties > General > Print Test Page. If it pri
 
 Before changing ports, note the original port name. If the new port fails, reselect the original WSD port in the Ports list and restart the Print Spooler service. This restores the previous configuration.
 
-If the offline status persists after these checks,
+If the offline status persists after these checks, [ask for help](/#consult) so we can review your port and queue details.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) so we can review your port and queue details.

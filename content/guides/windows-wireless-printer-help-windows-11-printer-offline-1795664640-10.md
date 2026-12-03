@@ -31,8 +31,6 @@ Clear any paused jobs, then print a one-page test from Notepad. Watch the queue:
 
 If you changed the port or driver and printing worsens, return to Printer > Properties > Ports and reselect the port name you recorded earlier, then restart the Print Spooler service from Services. This restores the previous configuration without reinstalling the printer.
 
-If the queue still refuses to leave the offline state after these checks,
+If the queue still refuses to leave the offline state after these checks, [ask for help](/#consult) with your port name and queue status noted.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) with your port name and queue status noted.

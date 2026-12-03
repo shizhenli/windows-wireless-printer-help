@@ -31,8 +31,6 @@ Print a Windows test page from Printer properties > General > Print Test Page. A
 
 ## Rollback Note
 
-If you changed the port, record the original port name before editing so you can restore it. If the test page fails after changes, revert the port and restart the spooler again. For a guided diagnosis,
+If you changed the port, record the original port name before editing so you can restore it. If the test page fails after changes, revert the port and restart the spooler again. For a guided diagnosis, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

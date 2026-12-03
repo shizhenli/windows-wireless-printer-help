@@ -6,6 +6,7 @@ seo_description: "Fix the HP printer offline but connected to Wi-Fi issue on Win
 keywords:
   - "hp printer offline but connected to wifi mac"
 date: 2026-11-29T09:12:32+08:00
+lastmod: 2026-11-29T21:24:21+08:00
 publishDate: 2026-11-29T09:12:32+08:00
 draft: false
 categories:

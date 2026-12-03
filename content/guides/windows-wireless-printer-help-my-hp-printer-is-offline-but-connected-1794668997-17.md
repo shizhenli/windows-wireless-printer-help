@@ -27,8 +27,6 @@ Press Windows + R, type services.msc, and press Enter. Find Print Spooler, right
 
 If switching ports causes new errors, return to the original port in Printer > Properties > Ports and restart the spooler again. Your previous configuration is restored.
 
-If the offline status persists after these checks, the issue may involve driver or network profile settings. For a controlled diagnosis of **my hp printer is offline but connected to wifi**,
+If the offline status persists after these checks, the issue may involve driver or network profile settings. For a controlled diagnosis of **my hp printer is offline but connected to wifi**, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

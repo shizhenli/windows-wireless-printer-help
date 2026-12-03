@@ -29,8 +29,6 @@ Print a one-page test from Notepad. If it prints and the queue status clears, th
 
 ## Rollback note
 
-If the new TCP/IP port does not print, switch the printer back to its original WSD port in Printer properties > Ports and restart the Print Spooler. This restores the prior state so you can diagnose further without losing the original configuration. For guided help,
+If the new TCP/IP port does not print, switch the printer back to its original WSD port in Printer properties > Ports and restart the Print Spooler. This restores the prior state so you can diagnose further without losing the original configuration. For guided help, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

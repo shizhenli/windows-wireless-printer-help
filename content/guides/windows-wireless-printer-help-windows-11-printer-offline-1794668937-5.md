@@ -33,8 +33,6 @@ Print a test page from Printer properties > General > Print Test Page. If it pri
 
 ## Rollback Note
 
-If you changed the port or driver and printing worsens, return to the previous port selection in Printer properties > Ports and restart the spooler. For a guided check of your specific queue state,
+If you changed the port or driver and printing worsens, return to the previous port selection in Printer properties > Ports and restart the spooler. For a guided check of your specific queue state, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

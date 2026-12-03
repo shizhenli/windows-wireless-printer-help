@@ -29,8 +29,6 @@ Print a test page from Printer properties > General > Print Test Page. If it pri
 
 ## Rollback Note
 
-If the new WSD port doesn't restore printing, switch back to the original port in Printer properties > Ports, then consider a standard TCP/IP port using the printer's IP address. For guided help,
+If the new WSD port doesn't restore printing, switch back to the original port in Printer properties > Ports, then consider a standard TCP/IP port using the printer's IP address. For guided help, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

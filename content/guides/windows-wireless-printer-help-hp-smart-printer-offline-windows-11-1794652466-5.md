@@ -29,10 +29,8 @@ Print a one-page test document from Notepad. Watch the queue: the status should 
 
 ## Rollback Note
 
-If a port change makes things worse, return to the previous port selection in Printer > Properties > Ports before trying another method. For persistent cases,
+If a port change makes things worse, return to the previous port selection in Printer > Properties > Ports before trying another method. For persistent cases, [ask for help](/#consult) rather than reinstalling drivers blindly.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) rather than reinstalling drivers blindly.
 
 A quick check of the printer's IP and the Windows port usually resolves an **hp smart printer offline windows 11** status without a full reset.

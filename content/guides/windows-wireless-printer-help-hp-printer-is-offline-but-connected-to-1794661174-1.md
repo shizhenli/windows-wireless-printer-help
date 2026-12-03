@@ -31,8 +31,6 @@ Print a Windows test page from Printer > Properties > Print Test Page. If it pri
 
 If you changed the port or driver during these steps and printing worsens, return to the previous port selection or use System Restore to revert. Keep a note of the original port name before editing.
 
-If the offline status persists after these checks,
+If the offline status persists after these checks, [ask for help](/#consult) for a guided diagnosis.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) for a guided diagnosis.

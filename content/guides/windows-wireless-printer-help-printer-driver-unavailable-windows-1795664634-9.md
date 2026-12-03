@@ -29,8 +29,6 @@ After adding by IP, print a Windows test page. Success means the driver and port
 
 ## Rollback note
 
-If manual addition makes things worse, remove the printer from Printers & scanners, restart the Print Spooler service, and reconnect. Keep the original driver installer so you can revert. If discovery still fails,
+If manual addition makes things worse, remove the printer from Printers & scanners, restart the Print Spooler service, and reconnect. Keep the original driver installer so you can revert. If discovery still fails, [ask for help](/#consult) with the ping result and Device Manager status.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) with the ping result and Device Manager status.

@@ -31,8 +31,6 @@ Print a test page from Printer > Properties > Print Test Page. A successful page
 
 If you changed the port or driver during diagnosis, use Printer > Properties > Ports to reselect the original port, or Device Manager > Print queues > Update driver > Roll Back. This returns the setup to its prior state before you try another path.
 
-If the offline flag persists after these checks,
+If the offline flag persists after these checks, [ask for help](/#consult) with your queue status and printer IP address.
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult) with your queue status and printer IP address.

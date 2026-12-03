@@ -33,8 +33,6 @@ Print a test page from the printer's properties. If it prints, the status should
 
 ## Rollback Note
 
-If changes don't help, note your original port settings and revert them. For further diagnosis,
+If changes don't help, note your original port settings and revert them. For further diagnosis, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).

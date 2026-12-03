@@ -33,8 +33,6 @@ Print a test page from the newly added printer. If it prints, open the original 
 
 ## Rollback Note
 
-If these changes do not help, remove any printer entries you added during this process and restore the services you modified to their previous startup type. For guided diagnosis,
+If these changes do not help, remove any printer entries you added during this process and restore the services you modified to their previous startup type. For guided diagnosis, [ask for help](/#consult).
 
 ![Windows printer queue and port settings beside a printed test page](/images/service-detail-960.webp "Windows printer queue and port check")
-
-[Ask for help](/#consult).
