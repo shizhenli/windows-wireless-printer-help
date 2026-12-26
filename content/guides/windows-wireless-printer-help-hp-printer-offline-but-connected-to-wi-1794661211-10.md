@@ -1,13 +1,13 @@
 ---
-title: "HP Printer Offline on Wi-Fi: Fix Windows 11 Status Before You Reset"
+title: "HP Printer Embedded Web Page Loads but Shows Offline: Fix SNMP and Port 9100"
 description: "Clear a false HP offline status on Windows 11 by checking the queue, port, and SNMP settings, with verification steps and a rollback path."
-seo_title: "HP Printer Offline on Wi-Fi: Windows 11 Queue and Port Fix"
+seo_title: "HP Printer False Offline Flag: SNMP & Port 9100 Fix"
 seo_description: "Clear a false HP offline status on Windows 11 by checking the queue, port, and SNMP settings, with verification steps and a rollback path."
 keywords:
   - "hp printer offline but connected to wifi mac"
 date: "2026-11-17T10:12:18+08:00"
 publishDate: "2026-11-17T10:12:18+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Printing"

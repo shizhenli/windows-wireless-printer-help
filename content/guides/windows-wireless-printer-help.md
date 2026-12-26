@@ -1,13 +1,13 @@
 ---
 title: "Windows 11 Printer Offline: Check the Queue, Connection, and Port"
 description: "Trace a Windows 11 printer offline status through the queue, network path, and WSD port, with safe repair steps, a verification test, and rollback."
-seo_title: "Windows 11 Printer Offline: Queue, Connection, and WSD Port Checks"
+seo_title: "Windows 11 Printer Offline: Queue, Network & Port Fix"
 seo_description: "Trace a Windows 11 printer offline status through the queue, network path, and WSD port, with safe repair steps, a verification test, and rollback."
 keywords:
   - "windows 11 printer offline"
 date: "2026-11-13"
 publishDate: "2026-11-13"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Printing"

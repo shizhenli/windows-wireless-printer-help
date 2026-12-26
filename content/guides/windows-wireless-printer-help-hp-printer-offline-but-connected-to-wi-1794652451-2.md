@@ -1,13 +1,13 @@
 ---
 title: "HP Printer Offline but Connected to Wi-Fi: Windows 11 Status Fix"
 description: "Diagnose why Windows 11 still marks an HP printer offline while it holds a Wi-Fi connection, then repair the queue, port, and spooler state safely."
-seo_title: "HP Printer Offline Yet on Wi-Fi: Windows 11 Status Repair"
+seo_title: "HP Printer Offline on Wi-Fi: Windows 11 Spooler & Port Fix"
 seo_description: "Diagnose why Windows 11 still marks an HP printer offline while it holds a Wi-Fi connection, then repair the queue, port, and spooler state safely."
 keywords:
   - "hp printer offline but connected to wifi"
 date: "2026-11-14T20:01:34+08:00"
 publishDate: "2026-11-14T20:01:34+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Printing"
